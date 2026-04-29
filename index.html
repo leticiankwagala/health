@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellspring Health Centre II</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">WELLSPRING</div>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+        <label for="nav-toggle" class="nav-toggle-label">
+            <span></span>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#impact">Impact</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="mobile-only"><button>Donate</button></li>
+        </ul>
+
+        <button class="desktop-donate">Donate</button>
+    </nav>
+    
+
+    <section class="home" id="home">
+        <h1>Reliable Healthcare <span>For Everyone</span></h1>
+        <p>Wellspring Health Centre provides 24/7 outpatient, maternal and emergency services with a focus on
+            compassionate, community -driven care.</p>
+
+        <button>Book an Appointment</button>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="" alt="wellspring health centre">
+        </div>
+        <div class="about-text">
+            <h5>PROFESSIONAL EXCELLENCE</h5>
+
+            <h2>Modern Healthcare <span>Rooted in Community.</span></h2>
+            <p>We provide medical diagnostics and compassionate care, ensuring that every patient receives personalized
+                attention.</p>
+        </div>
+        <div class="about-cards">
+            <div class="card">
+                <svg></svg>
+                <h4>24 Hours</h4>
+                <p>Available for emergencies every day.</p>
+            </div>
+            <div class="card">
+                <svg></svg>
+                <h4>Trusted</h4>
+                <p>Certified healthcare professionals.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h1>Our Medical Services</h1>
+
+        <div class="service-cards">
+            <div class="s-cards">
+                <svg></svg>
+                <h4>General OPD</h4>
+                <p>Comprehensive diagnosis and management of common medical conditions.</p>
+            </div>
+            <div class="s-cards">
+                <svg></svg>
+                <h4>Maternal Health</h4>
+                <p>Dedicated 24/7 midwifery and expert antenatal clinics.</p>
+            </div>
+            <div class="s-cards">
+                <svg></svg>
+                <h4>Immunization</h4>
+                <p>Routine vaccinations and community outreach programs.</p>
+            </div>
+            <div class="s-cards">
+                <svg></svg>
+                <h4>Laboratory</h4>
+                <p>Advanced diagnostics providing rapid and accurate results.</p>
+            </div>
+            <div class="s-cards">
+                <svg></svg>
+                <h4>Emergency Care</h4>
+                <p>Immediate 24 Hour critical care and stabilization services.</p>
+            </div>
+            <div class="s-cards">
+                <svg></svg>
+                <h4>Postnatal Care</h4>
+                <p>Expert support for mother and child after delivery.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <h6>MEDICAL TEAM</h6>
+        <h2>Meet our <span>dedicated</span> professionals.</h2>
+
+        <div class="team-cards">
+            <div class="t-cards">
+                <img src="" alt="doctor">
+                <h4>Dr. Mwesigwa Joshua</h4>
+                <p>Chief Medical Officer</p>
+            </div>
+            <div class="t-cards">
+                <img src="" alt="nurse">
+                <h4>Nurse Chrisine</h4>
+                <p>Head of Nursing</p>
+            </div>
+            <div class="t-cards">
+                <img src="" alt="midwife">
+                <h4>Midwife Constance K.</h4>
+                <p>Lead Midwife</p>
+            </div>
+            <div class="t-cards">
+                <img src="" alt="lab">
+                <h4>Nurse Robinah</h4>
+                <p>Laboratory Technician</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="impact" id="impact">
+        <h1>Our Impact</h1>
+
+        <div class="impact-cards">
+            <div class="figures">
+                <h3>5k+</h3>
+                <p>PATIENTS SERVED</p>
+            </div>
+            <div class="figures">
+                <h3>50+</h3>
+                <p>DELIVERIES</p>
+            </div>
+            <div class="figures">
+                <h3>10K+</h3>
+                <p>HEALTHY LIVESp>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#impact">Impact</a></li>
+            </ul>
+        </div>
+        <div class="contact">
+            <h5>CONTACT INFO</h5>
+            <div class="contact">
+                <h5>PHONE</h5>
+                <p>+256 772 310 377</p>
+            </div>
+            <div class="contact">
+                <h5>EMAIL</h5>
+                <p>wellspringhealthcentre90@gmail.com</p>
+            </div>
+        </div>
+        <div class="visit">
+            <h6>VISIT US</h6>
+            <p>Wellspring Zone, Main Road <br>Bweogerere, Wakiso District <br>P.O Box 7543, Kampala, Uganda</p>
+        </div>
+        <div class="last">
+            <p>&copy; 2026 WELLSPRING HEALTH CENTRE II <span>.</span> BWEYOGERERE PRIVACY TERMS</p>
+
+        </div>
+    </footer>
+
+</body>
+<script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.style.animationPlayState = 'running';
+            }
+        });
+    });
+
+    document.querySelectorAll('section, .s-cards, .t-cards').forEach((el) => {
+        el.style.animationPlayState = 'paused';
+        observer.observe(el);
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('nav-toggle').checked = false;
+        });
+    });
+</script>
+
+</html>
